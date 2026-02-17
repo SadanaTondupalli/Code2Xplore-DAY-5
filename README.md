@@ -1,2 +1,13 @@
 # Code2Xplore-DAY-5
-Python-based transport load balancing system that classifies package weights and applies personalization rules to ensure safe and efficient loading.
+
+Name: Sadana Tondupalli
+
+L = 16
+PLI = 1
+
+Applied Rule: Rule B
+
+Rule B removes very light packages from the final loading plan to improve transport efficiency.
+
+This program classifies package weights and generates a balanced transport loading report.
+
